@@ -1,0 +1,6 @@
+@import './App.css';
+
+/* Additional overrides if needed */
+html, body, #root {
+  height: 100%;
+}
