@@ -5,7 +5,7 @@ A professional browser-based interactive design editor that allows users to crea
 ---
 
 ### 🎓 Internship Information
-- **Intern ID:** CT-5694
+- **Intern ID:** CITS8539
 - **Full Name:** Dasari Sandhya
 - **No. of Weeks:** 4 Weeks
 - **Project Name:** Collaborative Design Tool
